@@ -1,0 +1,7 @@
+Stage 4 verification (Python 3.12.16, scikit-learn 1.6.1, Streamlit 1.51.0)
+- Original SVM model SHA256: 507cfde00012f18fe9480684616e2e0c0f14d288132ed05142b3d7f18296c9ae
+- best_model.joblib is byte-identical to the Stage 3 svm.joblib.
+- Four automated tests passed: batch inputs and CSV roundtrip, invalid inputs, Streamlit manual prediction for both classes, and test set evaluation.
+- Recreated 405-sample test set: Accuracy 1.00, F1 1.00, ROC-AUC 1.00.
+- Streamlit server successfully started in a fresh virtual environment.
+- Browser screenshots and interactive browser CSV upload/download still require manual verification on the student's machine (browser executable unavailable in test environment).

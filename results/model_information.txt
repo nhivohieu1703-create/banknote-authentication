@@ -1,0 +1,15 @@
+BANKNOTE AUTHENTICATION - STAGE 3
+=================================
+Dataset: Banknote Authentication
+Duplicate rows: Removed
+Total samples: 1348
+Training samples: 943
+Testing samples: 405
+Input features: variance, skewness, curtosis, entropy
+Target: class
+Train/Test split: 70/30
+Random state: 42
+Cross-validation: Stratified 5-Fold
+Preprocessing: StandardScaler
+Main candidate: SVM
+Other candidates: Stacking, Voting, Gradient Boosting

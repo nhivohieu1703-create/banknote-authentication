@@ -1,0 +1,11 @@
+﻿Model,Best_CV_F1,Best_Params,Tuning_Time_s
+SVM,1.0,"{'model__kernel': 'rbf', 'model__gamma': 'scale', 'model__C': 50}",2.6686129570007324
+kNN,0.9976744186046511,"{'model__weights': 'distance', 'model__p': 2, 'model__n_neighbors': 7}",6.078834772109985
+MLP,0.9976744186046511,"{'model__hidden_layer_sizes': (100, 50), 'model__alpha': 0.01, 'model__activation': 'relu'}",26.613117456436157
+Logistic Regression,0.9953483599548518,"{'model__solver': 'liblinear', 'model__C': 100}",0.5035073757171631
+AdaBoost,0.9953349172878265,"{'model__n_estimators': 200, 'model__learning_rate': 1.0}",18.061065673828125
+Gradient Boosting,0.9930635838150289,"{'model__n_estimators': 200, 'model__max_depth': 2, 'model__learning_rate': 0.2}",12.19369888305664
+LDA,0.9863867253729068,"{'model__solver': 'svd', 'model__shrinkage': None}",0.5538637638092041
+Random Forest,0.9860150375939849,"{'model__n_estimators': 100, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_depth': 20}",28.519726276397705
+Decision Tree,0.9813508036017262,"{'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_depth': None, 'model__criterion': 'gini'}",0.5725851058959961
+Naive Bayes,0.8220111933320867,{'model__var_smoothing': np.float64(1e-12)},0.40267276763916016
